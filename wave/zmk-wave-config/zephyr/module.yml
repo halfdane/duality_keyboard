@@ -1,4 +1,0 @@
-name: zmk-keyboards-katori
-build:
-  settings:
-    board_root: .
